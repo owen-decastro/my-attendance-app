@@ -1,0 +1,49 @@
+{
+  "cli": {
+    "version": ">= 16.17.4",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "channel": "development"
+    },
+    "preview": {
+      "android": {
+        "buildType": "apk"
+      },
+      "distribution": "internal",
+      "channel": "preview"
+    },
+    "production": {
+      "autoIncrement": true,
+      "channel": "production"
+    }
+  },
+  "submit": {
+    "production": {}
+  },
+  "extra": {
+    "eas": {
+      "projectId": "1f3e1596-e49a-4e8d-862f-154b82efe114"
+    }
+  },
+  "expo": {
+    "android": {
+      "package": "com.owen_decastro.my_app"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/1f3e1596-e49a-4e8d-862f-154b82efe114"
+    },
+    "ios": {},
+    "extra": {
+      "eas": {
+        "projectId": "1f3e1596-e49a-4e8d-862f-154b82efe114"
+      }
+    }
+  }
+}
